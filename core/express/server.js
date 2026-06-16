@@ -299,6 +299,7 @@ function Server(serverConfig = {}) {
     startServer,
     addHandler,
     executeRequest,
+    use: (...args) => app.use(...args),
   };
 }
 module.exports = Server;
