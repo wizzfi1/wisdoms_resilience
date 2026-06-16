@@ -5,7 +5,7 @@ const swaggerSpec = {
     version: '1.0.0',
     description: 'Resilience17 assessment — Creator Card microservice',
   },
-  servers: [{ url: process.env.BASE_URL || `http://localhost:${process.env.PORT || 3000}` }],
+  servers: [{ url: '/' }],
   components: {
     schemas: {
       Link: {
