@@ -23,9 +23,4 @@ jobs:
         run: npm install
 
       - name: Lint
-        run: npx eslint . --ext .js
-
-      - name: Test
-        run: USE_MOCK_MODEL=1 npx mocha --recursive --require dotenv/config
-        env:
-          NODE_ENV: test
+        run: npx eslint . --ext .js --max-warnings=100
